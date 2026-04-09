@@ -1,0 +1,18 @@
+*tiny-equalizer.txt*  Equalize splits on terminal resize
+
+Author: Stephen Waits <https://github.com/swaits>
+License: MIT
+
+==============================================================================
+CONTENTS                                      *tiny-equalizer-contents*
+
+  1. Introduction ........................ |tiny-equalizer-introduction|
+
+==============================================================================
+1. INTRODUCTION                            *tiny-equalizer-introduction*
+
+tiny-equalizer.nvim equalizes all splits when the terminal is resized,
+preserving your current tab. No configuration needed.
+
+==============================================================================
+vim:tw=78:ts=8:ft=help:norl:
